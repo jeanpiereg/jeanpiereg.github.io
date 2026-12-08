@@ -1,15 +1,9 @@
-/* =========================================================
-   CERTIFICACIONES — edita solo esta lista.
-   1) Copia la imagen de tu certificado en assets/certs/
-   2) Agrega un objeto con el nombre de archivo en "img".
-   Si la imagen no existe, se muestra un recuadro con las iniciales.
-   ========================================================= */
 const CERTS = [
   { name: "eJPT", issuer: "INE Security", date: "2024", id: "ID-0001", img: "assets/certs/ejpt.jpg" },
-  { name: "Security+", issuer: "CompTIA", date: "2024", id: "ID-0002", img: "assets/certs/security-plus.jpg" },
-  { name: "CPTS", issuer: "Hack The Box", date: "2025", id: "ID-0003", img: "assets/certs/cpts.jpg" },
-  { name: "Certificación 4", issuer: "Entidad emisora", date: "2025", id: "", img: "assets/certs/cert4.jpg" },
-  { name: "Certificación 5", issuer: "Entidad emisora", date: "2025", id: "", img: "assets/certs/cert5.jpg" },
+  { name: "C|PW + IA", issuer: "UNI", date: "2025", id: "ID-017 - 0132126", img: "assets/certs/cpw.png" },
+  { name: "C|EH + IA", issuer: "UNI", date: "2025", id: "ID-017 - 0132067", img: "assets/certs/ceh.png" },
+  { name: "Red Hat", issuer: "Entidad emisora", date: "2025", id: "", img: "assets/certs/cert4.jpg" },
+  { name: "CCNA", issuer: "Entidad emisora", date: "2025", id: "", img: "assets/certs/cert5.jpg" },
   { name: "Certificación 6", issuer: "Entidad emisora", date: "2026", id: "", img: "assets/certs/cert6.jpg" }
 ];
 
