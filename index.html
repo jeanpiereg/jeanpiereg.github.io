@@ -1,1275 +1,144 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Portafolio profesional de un Ingeniero en Ciberseguridad especializado en redes, seguridad ofensiva, consultoría e implementación tecnológica."
-  />
-  <meta name="theme-color" content="#07090E" />
-
-  <title>Jean Piere Guzmán | Candidato - Ing. de Ciberseguridad</title>
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
-
-  <script src="https://unpkg.com/lucide@latest"></script>
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            cyber: {
-              bg: "#07090E",
-              panel: "#0D111A",
-              green: "#00FF66",
-              cyan: "#00E5FF",
-              text: "#E6EDF3",
-              muted: "#8B949E",
-              border: "#202938"
-            }
-          },
-          fontFamily: {
-            sans: ["Inter", "sans-serif"],
-            mono: ["Fira Code", "monospace"]
-          },
-          boxShadow: {
-            neonGreen: "0 0 35px rgba(0,255,102,0.12)",
-            neonCyan: "0 0 35px rgba(0,229,255,0.12)"
-          },
-          animation: {
-            "pulse-slow": "pulse 4s ease-in-out infinite",
-            "float": "float 5s ease-in-out infinite",
-            "grid": "gridMove 20s linear infinite"
-          },
-          keyframes: {
-            float: {
-              "0%, 100%": {
-                transform: "translateY(0px)"
-              },
-              "50%": {
-                transform: "translateY(-10px)"
-              }
-            },
-            gridMove: {
-              "0%": {
-                transform: "translate(0, 0)"
-              },
-              "100%": {
-                transform: "translate(50px, 50px)"
-              }
-            }
-          }
-        }
-      }
-    };
-  </script>
-
-  <style>
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background: #07090e;
-      color: #e6edf3;
-      font-family: "Inter", sans-serif;
-      overflow-x: hidden;
-    }
-
-    ::selection {
-      background: rgba(0, 255, 102, 0.22);
-      color: #ffffff;
-    }
-
-    /* Scrollbar */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-
-    ::-webkit-scrollbar-track {
-      background: #07090e;
-    }
-
-    ::-webkit-scrollbar-thumb {
-      background: #202938;
-      border-radius: 999px;
-    }
-
-    ::-webkit-scrollbar-thumb:hover {
-      background: #00ff66;
-    }
-
-    .cyber-grid {
-      position: absolute;
-      inset: 0;
-      background-image:
-        linear-gradient(rgba(0, 229, 255, 0.045) 1px, transparent 1px),
-        linear-gradient(
-          90deg,
-          rgba(0, 229, 255, 0.045) 1px,
-          transparent 1px
-        );
-      background-size: 50px 50px;
-      mask-image: linear-gradient(to bottom, black, transparent 90%);
-      pointer-events: none;
-    }
-
-    .glow-green {
-      box-shadow:
-        0 0 0 1px rgba(0, 255, 102, 0.08),
-        0 0 30px rgba(0, 255, 102, 0.09),
-        inset 0 0 30px rgba(0, 255, 102, 0.025);
-    }
-
-    .glow-cyan {
-      box-shadow:
-        0 0 0 1px rgba(0, 229, 255, 0.08),
-        0 0 30px rgba(0, 229, 255, 0.09),
-        inset 0 0 30px rgba(0, 229, 255, 0.025);
-    }
-
-    .gradient-line {
-      background: linear-gradient(
-        90deg,
-        transparent,
-        #00ff66,
-        #00e5ff,
-        transparent
-      );
-    }
-
-    .glass {
-      background: rgba(13, 17, 26, 0.72);
-      border: 1px solid rgba(139, 148, 158, 0.12);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-
-    .interactive-card {
-      transition:
-        transform 300ms ease,
-        border-color 300ms ease,
-        box-shadow 300ms ease,
-        background 300ms ease;
-    }
-
-    .interactive-card:hover {
-      transform: translateY(-7px);
-      border-color: rgba(0, 255, 102, 0.28);
-      box-shadow:
-        0 18px 50px rgba(0, 0, 0, 0.3),
-        0 0 35px rgba(0, 255, 102, 0.07);
-    }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(24px);
-      transition:
-        opacity 800ms ease,
-        transform 800ms ease;
-    }
-
-    .reveal.active {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .btn-primary {
-      transition:
-        transform 200ms ease,
-        box-shadow 200ms ease,
-        background 200ms ease;
-    }
-
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 30px rgba(0, 255, 102, 0.2);
-    }
-
-    .terminal-text {
-      font-family: "Fira Code", monospace;
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jean Piere Guzmán · Ciberseguridad</title>
+  <meta name="description" content="Portafolio de ciberseguridad: perfil, habilidades y certificaciones.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
+<body>
 
-<body class="bg-cyber-bg text-cyber-text">
-
-  <header
-    id="navbar"
-    class="fixed top-0 left-0 right-0 z-50 border-b border-white/5 bg-[#07090E]/80 backdrop-blur-xl"
-  >
-    <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8">
-
-      <!-- Logo -->
-      <a href="#inicio" class="group flex items-center gap-3">
-        <div
-          class="flex h-10 w-10 items-center justify-center rounded-lg border border-cyber-green/20 bg-cyber-green/5"
-        >
-          <span class="terminal-text text-sm font-semibold text-cyber-green">
-            &gt;_
-          </span>
-        </div>
-
-        <div>
-          <p class="text-sm font-bold tracking-wide text-white">
-            Jean Piere Guzmán<span class="text-cyber-green">.</span>
-          </p>
-          <p class="terminal-text text-[10px] uppercase tracking-[0.18em] text-cyber-muted">
-            Cybersecurity Engineer Candidate
-          </p>
-        </div>
-      </a>
-
-      <nav class="hidden items-center gap-8 md:flex">
-        <a
-          href="#inicio"
-          class="text-sm text-gray-400 transition hover:text-cyber-green"
-        >
-          Inicio
-        </a>
-
-        <a
-          href="#metricas"
-          class="text-sm text-gray-400 transition hover:text-cyber-green"
-        >
-          Métricas
-        </a>
-
-        <a
-          href="#servicios"
-          class="text-sm text-gray-400 transition hover:text-cyber-green"
-        >
-          Servicios
-        </a>
-
-        <a
-          href="#sobre-mi"
-          class="text-sm text-gray-400 transition hover:text-cyber-green"
-        >
-          Sobre mí
-        </a>
-
-        <a
-          href="#contacto"
-          class="rounded-lg border border-cyber-green/40 bg-cyber-green/10 px-4 py-2 text-sm font-semibold text-cyber-green transition hover:bg-cyber-green hover:text-black"
-        >
-          Contactar
-        </a>
-      </nav>
-
-      <button
-        id="menu-button"
-        class="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 text-gray-300 md:hidden"
-        aria-label="Abrir menú"
-        aria-expanded="false"
-      >
-        <i data-lucide="menu" class="h-5 w-5"></i>
-      </button>
-    </div>
-
-    <div
-      id="mobile-menu"
-      class="hidden border-t border-white/5 bg-[#090D16]/95 px-5 py-5 md:hidden"
-    >
-      <div class="mx-auto flex max-w-7xl flex-col gap-4">
-
-        <a
-          href="#inicio"
-          class="mobile-link rounded-lg px-3 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-cyber-green"
-        >
-          Inicio
-        </a>
-
-        <a
-          href="#metricas"
-          class="mobile-link rounded-lg px-3 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-cyber-green"
-        >
-          Métricas
-        </a>
-
-        <a
-          href="#servicios"
-          class="mobile-link rounded-lg px-3 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-cyber-green"
-        >
-          Servicios
-        </a>
-
-        <a
-          href="#sobre-mi"
-          class="mobile-link rounded-lg px-3 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-cyber-green"
-        >
-          Sobre mí
-        </a>
-
-        <a
-          href="#contacto"
-          class="mobile-link mt-1 rounded-lg border border-cyber-green/30 bg-cyber-green/10 px-3 py-2 text-center text-sm font-semibold text-cyber-green"
-        >
-          Contactar
-        </a>
-      </div>
-    </div>
+  <header class="nav" id="nav">
+    <a class="brand" href="#inicio">Jean<span>.sec</span></a>
+    <nav>
+      <a href="#perfil">Perfil</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#certificaciones">Certificaciones</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#contacto" class="nav-cta">Contacto</a>
+    </nav>
   </header>
 
-  <main>
+  <!-- PANEL PRINCIPAL CON VIDEO DE FONDO -->
+  <section class="hero" id="inicio">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/video/poster.jpg">
+      <source src="assets/video/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero-shade"></div>
+    <div class="hero-grid"></div>
 
-    <section
-      id="inicio"
-      class="relative flex min-h-screen items-center overflow-hidden pt-24"
-    >
-      <div class="cyber-grid animate-grid"></div>
-
-      <div
-        class="absolute left-[-10%] top-[15%] h-[420px] w-[420px] rounded-full bg-cyber-green/5 blur-[120px]"
-      ></div>
-
-      <div
-        class="absolute right-[-10%] top-[20%] h-[420px] w-[420px] rounded-full bg-cyber-cyan/5 blur-[120px]"
-      ></div>
-
-      <div class="relative z-10 mx-auto w-full max-w-7xl px-5 py-24 sm:px-8 lg:py-32">
-        <div class="grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
-
-          <div class="reveal">
-
-            <div
-              class="mb-7 inline-flex items-center gap-2 rounded-full border border-cyber-green/20 bg-cyber-green/5 px-4 py-2"
-            >
-              <span class="relative flex h-2 w-2">
-                <span
-                  class="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyber-green opacity-70"
-                ></span>
-                <span
-                  class="relative inline-flex h-2 w-2 rounded-full bg-cyber-green"
-                ></span>
-              </span>
-
-              <span class="terminal-text text-xs text-cyber-green">
-                SISTEMAS · REDES · SEGURIDAD
-              </span>
-            </div>
-
-            <h1
-              class="max-w-4xl text-5xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-6xl lg:text-7xl"
-            >
-              Blindando
-              <span
-                class="bg-gradient-to-r from-cyber-green to-cyber-cyan bg-clip-text text-transparent"
-              >
-                infraestructuras.
-              </span>
-              <br />
-              Mitigando riesgos.
-            </h1>
-
-            <p class="mt-7 max-w-2xl text-base leading-8 text-cyber-muted sm:text-lg">
-              Candidato a Ingeniería de Ciberseguridad especializado en redes,
-              seguridad ofensiva, análisis de riesgos e implementación
-              de soluciones tecnológicas orientadas a proteger
-              infraestructuras digitales.
-            </p>
-
-            <div class="mt-9 flex flex-col gap-3 sm:flex-row">
-              <a
-                href="#servicios"
-                class="btn-primary inline-flex items-center justify-center gap-2 rounded-lg bg-cyber-green px-6 py-3.5 text-sm font-bold text-black"
-              >
-                Ver Servicios
-                <i data-lucide="arrow-right" class="h-4 w-4"></i>
-              </a>
-
-              <a
-                href="#contacto"
-                class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-6 py-3.5 text-sm font-semibold text-white transition hover:border-cyber-cyan/30 hover:bg-cyber-cyan/5 hover:text-cyber-cyan"
-              >
-                Hablemos
-                <i data-lucide="message-square" class="h-4 w-4"></i>
-              </a>
-            </div>
-
-            <div class="mt-12">
-              <p class="mb-4 terminal-text text-xs uppercase tracking-[0.18em] text-gray-600">
-                Áreas de especialización
-              </p>
-
-              <div class="flex flex-wrap gap-2">
-                <span class="rounded-md border border-white/10 bg-white/[0.02] px-3 py-2 text-xs text-gray-400">
-                  Pentesting
-                </span>
-
-                <span class="rounded-md border border-white/10 bg-white/[0.02] px-3 py-2 text-xs text-gray-400">
-                  Red Team
-                </span>
-
-                <span class="rounded-md border border-white/10 bg-white/[0.02] px-3 py-2 text-xs text-gray-400">
-                  Blue Team
-                </span>
-
-                <span class="rounded-md border border-white/10 bg-white/[0.02] px-3 py-2 text-xs text-gray-400">
-                  Networking
-                </span>
-
-                <span class="rounded-md border border-white/10 bg-white/[0.02] px-3 py-2 text-xs text-gray-400">
-                  SIEM
-                </span>
-
-                <span class="rounded-md border border-white/10 bg-white/[0.02] px-3 py-2 text-xs text-gray-400">
-                  Hardening
-                </span>
-              </div>
-            </div>
-          </div>
-
-          <div class="reveal lg:justify-self-end">
-            <div
-              class="glass relative overflow-hidden rounded-2xl border border-white/10 p-5 shadow-2xl shadow-black/30"
-            >
-              <div class="absolute inset-x-0 top-0 h-px gradient-line"></div>
-
-              <div class="mb-5 flex items-center justify-between">
-                <div class="flex items-center gap-2">
-                  <span class="h-2.5 w-2.5 rounded-full bg-red-400/70"></span>
-                  <span class="h-2.5 w-2.5 rounded-full bg-yellow-400/70"></span>
-                  <span class="h-2.5 w-2.5 rounded-full bg-green-400/70"></span>
-                </div>
-
-                <span class="terminal-text text-[10px] text-gray-600">
-                  security-console
-                </span>
-              </div>
-
-              <!-- Terminal -->
-              <div class="rounded-xl border border-white/5 bg-black/30 p-5">
-                <p class="terminal-text text-xs leading-7 text-gray-500">
-                  <span class="text-cyber-green">$</span>
-                  whoami
-                </p>
-
-                <p class="terminal-text text-sm text-gray-200">
-                  cybersecurity_engineer
-                </p>
-
-                <p class="mt-3 terminal-text text-xs leading-7 text-gray-500">
-                  <span class="text-cyber-green">$</span>
-                  cat specialization.txt
-                </p>
-
-                <p class="terminal-text text-xs leading-7 text-cyber-cyan">
-                  NETWORK SECURITY<br />
-                  PENTESTING<br />
-                  SECURITY CONSULTING<br />
-                  TECHNOLOGY IMPLEMENTATION
-                </p>
-
-                <p class="mt-3 terminal-text text-xs leading-7 text-gray-500">
-                  <span class="text-cyber-green">$</span>
-                  system_status
-                </p>
-
-                <div class="mt-1 flex items-center gap-2 terminal-text text-xs">
-                  <span class="h-2 w-2 rounded-full bg-cyber-green"></span>
-                  <span class="text-cyber-green">
-                    ALL SYSTEMS SECURED
-                  </span>
-                </div>
-              </div>
-
-              <div class="mt-5 grid grid-cols-2 gap-3">
-                <div class="rounded-xl border border-white/5 bg-white/[0.02] p-4">
-                  <p class="terminal-text text-[10px] text-gray-600">
-                    STATUS
-                  </p>
-                  <p class="mt-1 text-sm font-semibold text-white">
-                    Active
-                  </p>
-                </div>
-
-                <div class="rounded-xl border border-white/5 bg-white/[0.02] p-4">
-                  <p class="terminal-text text-[10px] text-gray-600">
-                    FOCUS
-                  </p>
-                  <p class="mt-1 text-sm font-semibold text-white">
-                    Security
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
+    <div class="hero-content" id="heroContent">
+      <p class="hero-kicker" data-in style="--d:.1s">Especialista en ciberseguridad Ofensiva</p>
+      <h1 data-in style="--d:.25s">Jean Piere<br>Guzmán</h1>
+      <p class="hero-sub" data-in style="--d:.4s">Pentesting, análisis de vulnerabilidades y defensa de sistemas. Aprendo atacando para saber proteger.</p>
+      <div class="hero-actions" data-in style="--d:.55s">
+        <a class="btn btn-light" href="#certificaciones">Ver certificaciones</a>
+        <a class="btn btn-ghost" href="assets/cv.pdf" download>Descargar CV</a>
       </div>
+    </div>
 
-      <a
-        href="#metricas"
-        class="absolute bottom-7 left-1/2 hidden -translate-x-1/2 items-center gap-2 text-gray-600 transition hover:text-cyber-green md:flex"
-      >
-        <span class="terminal-text text-[10px]">SCROLL</span>
-        <i data-lucide="chevron-down" class="h-4 w-4 animate-bounce"></i>
-      </a>
-    </section>
+    <a class="scroll-hint" href="#perfil" aria-label="Bajar"><i></i></a>
+  </section>
 
-    <section id="metricas" class="relative border-y border-white/5 bg-[#090D16]">
-      <div class="mx-auto max-w-7xl px-5 py-24 sm:px-8">
-
-        <div class="reveal mb-12 max-w-2xl">
-          <p class="terminal-text text-xs uppercase tracking-[0.25em] text-cyber-green">
-            01 / Métricas
-          </p>
-
-          <h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-            Experiencia respaldada por práctica.
-          </h2>
-
-          <p class="mt-4 leading-7 text-cyber-muted">
-            Resultados cuantificables y experiencia práctica en laboratorios,
-            auditorías y proyectos de seguridad.
-          </p>
-        </div>
-
-        <div class="grid gap-5 md:grid-cols-2">
-
-          <article
-            class="interactive-card reveal glow-green rounded-2xl border border-cyber-green/10 bg-cyber-panel/80 p-7"
-          >
-            <div class="flex items-start justify-between gap-6">
-              <div>
-                <p class="terminal-text text-xs uppercase tracking-[0.18em] text-gray-500">
-                  Hack The Box
-                </p>
-
-                <div class="mt-3 flex items-end gap-3">
-                  <span class="text-5xl font-extrabold text-cyber-green">
-                    +10
-                  </span>
-
-                  <span class="mb-2 text-sm text-gray-400">
-                    máquinas
-                  </span>
-                </div>
-
-                <p class="mt-3 text-sm leading-6 text-gray-500">
-                  Laboratorios y máquinas comprometidas como parte
-                  del entrenamiento en seguridad ofensiva.
-                </p>
-              </div>
-
-              <div
-                class="hidden h-12 w-12 items-center justify-center rounded-xl border border-cyber-green/20 bg-cyber-green/5 sm:flex"
-              >
-                <i
-                  data-lucide="terminal"
-                  class="h-5 w-5 text-cyber-green"
-                ></i>
-              </div>
-            </div>
-          </article>
-
-          <article
-            class="interactive-card reveal glow-cyan rounded-2xl border border-cyber-cyan/10 bg-cyber-panel/80 p-7"
-          >
-            <div class="flex items-start justify-between gap-6">
-              <div>
-                <p class="terminal-text text-xs uppercase tracking-[0.18em] text-gray-500">
-                  Servicios preprofesionales
-                </p>
-
-                <div class="mt-3 flex items-end gap-3">
-                  <span class="text-5xl font-extrabold text-cyber-cyan">
-                    +3
-                  </span>
-
-                  <span class="mb-2 text-sm text-gray-400">
-                    proyectos
-                  </span>
-                </div>
-
-                <p class="mt-3 text-sm leading-6 text-gray-500">
-                  Servicios, auditorías y trabajos técnicos realizados
-                  en entornos de infraestructura y ciberseguridad reales.
-                </p>
-              </div>
-
-              <div
-                class="hidden h-12 w-12 items-center justify-center rounded-xl border border-cyber-cyan/20 bg-cyber-cyan/5 sm:flex"
-              >
-                <i
-                  data-lucide="shield-check"
-                  class="h-5 w-5 text-cyber-cyan"
-                ></i>
-              </div>
-            </div>
-          </article>
-
-        </div>
+  <!-- PERFIL -->
+  <section class="section" id="perfil">
+    <div class="wrap two-col">
+      <div class="reveal">
+        <h2>Sobre mí</h2>
+        <p class="lead">Escribe aquí una presentación corta: quién eres, en qué te especializas y qué tipo de proyectos o equipos buscas.</p>
+        <p>Añade un segundo párrafo con lo que te diferencia: laboratorios resueltos, CTFs, programas de bug bounty o proyectos propios.</p>
       </div>
-    </section>
-
-    <section class="relative">
-      <div class="mx-auto max-w-7xl px-5 py-24 sm:px-8">
-
-        <div class="reveal text-center">
-          <p class="terminal-text text-xs uppercase tracking-[0.25em] text-gray-500">
-            Empresas y colaboradores
-          </p>
-
-          <h2 class="mt-3 text-2xl font-bold text-white sm:text-3xl">
-            Organizaciones con las que he trabajado
-          </h2>
-
-          <p class="mx-auto mt-4 max-w-2xl text-sm leading-7 text-cyber-muted">
-            Espacio reservado para incorporar logos de empresas,
-            clientes o instituciones.
-          </p>
-        </div>
-
-        <div class="reveal mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-
-          <div
-            class="group flex h-24 items-center justify-center rounded-xl border border-white/5 bg-white/[0.02] transition hover:border-cyber-green/20 hover:bg-cyber-green/[0.03]"
-          >
-          <img
-          src="assets/franchettis-sac.png"
-          alt="Empresa"
-          class="max-h-20 max-w-[200px] w-auto object-contain opacity-50 grayscale transition duration-300 group-hover:opacity-100 group-hover:grayscale-0"
-          />
-          </div>
-
-          <div
-            class="group flex h-24 items-center justify-center rounded-xl border border-white/5 bg-white/[0.02] transition hover:border-cyber-green/20 hover:bg-cyber-green/[0.03]"
-          >
-            <span class="terminal-text text-xs tracking-widest text-gray-600 transition group-hover:text-gray-300">
-              EMPRESA 02
-            </span>
-          </div>
-
-          <div
-            class="group flex h-24 items-center justify-center rounded-xl border border-white/5 bg-white/[0.02] transition hover:border-cyber-green/20 hover:bg-cyber-green/[0.03]"
-          >
-            <span class="terminal-text text-xs tracking-widest text-gray-600 transition group-hover:text-gray-300">
-              EMPRESA 03
-            </span>
-          </div>
-
-          <div
-            class="group flex h-24 items-center justify-center rounded-xl border border-white/5 bg-white/[0.02] transition hover:border-cyber-green/20 hover:bg-cyber-green/[0.03]"
-          >
-            <span class="terminal-text text-xs tracking-widest text-gray-600 transition group-hover:text-gray-300">
-              EMPRESA 04
-            </span>
-          </div>
-
-          <div
-            class="group flex h-24 items-center justify-center rounded-xl border border-white/5 bg-white/[0.02] transition hover:border-cyber-green/20 hover:bg-cyber-green/[0.03]"
-          >
-            <span class="terminal-text text-xs tracking-widest text-gray-600 transition group-hover:text-gray-300">
-              EMPRESA 05
-            </span>
-          </div>
-
-          <div
-            class="group flex h-24 items-center justify-center rounded-xl border border-white/5 bg-white/[0.02] transition hover:border-cyber-green/20 hover:bg-cyber-green/[0.03]"
-          >
-            <span class="terminal-text text-xs tracking-widest text-gray-600 transition group-hover:text-gray-300">
-              EMPRESA 06
-            </span>
-          </div>
-
-        </div>
-
+      <div class="stats reveal">
+        <div class="stat"><b data-count="6">0</b><span>Certificaciones</span></div>
+        <div class="stat"><b data-count="120" data-plus>0</b><span>Máquinas resueltas</span></div>
+        <div class="stat"><b data-count="3" data-plus>0</b><span>Años de práctica</span></div>
+        <div class="stat"><b data-count="15" data-plus>0</b><span>CTFs jugados</span></div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- ======================================
-         SERVICIOS
-    =========================================== -->
-    <section id="servicios" class="border-y border-white/5 bg-[#090D16]">
-      <div class="mx-auto max-w-7xl px-5 py-24 sm:px-8">
-
-        <div class="reveal mb-12">
-          <p class="terminal-text text-xs uppercase tracking-[0.25em] text-cyber-green">
-            02 / Servicios
-          </p>
-
-          <h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-            Seguridad aplicada a tu infraestructura.
-          </h2>
-
-          <p class="mt-4 max-w-2xl leading-7 text-cyber-muted">
-            Servicios enfocados en identificar riesgos, reducir superficies
-            de ataque y fortalecer la seguridad tecnológica.
-          </p>
-        </div>
-
-        <div class="grid gap-5 lg:grid-cols-3">
-
-          <!-- Servicio 1 -->
-          <article
-            class="interactive-card reveal group rounded-2xl border border-white/10 bg-cyber-panel p-7"
-          >
-            <div
-              class="flex h-12 w-12 items-center justify-center rounded-xl border border-cyber-green/20 bg-cyber-green/5 transition group-hover:bg-cyber-green/10"
-            >
-              <i
-                data-lucide="network"
-                class="h-6 w-6 text-cyber-green"
-              ></i>
-            </div>
-
-            <p class="mt-7 terminal-text text-xs text-gray-600">
-              SERVICE_01
-            </p>
-
-            <h3 class="mt-2 text-xl font-bold text-white">
-              Seguridad en Redes
-            </h3>
-
-            <p class="mt-4 text-sm leading-7 text-cyber-muted">
-              Evaluación y fortalecimiento de infraestructuras de red
-              para mejorar la disponibilidad, segmentación y resistencia
-              frente a amenazas.
-            </p>
-
-            <div class="mt-7 space-y-3">
-              <div class="flex items-center gap-2 text-sm text-gray-400">
-                <i data-lucide="check" class="h-4 w-4 text-cyber-green"></i>
-                Hardening
-              </div>
-
-              <div class="flex items-center gap-2 text-sm text-gray-400">
-                <i data-lucide="check" class="h-4 w-4 text-cyber-green"></i>
-                Segmentación de red
-              </div>
-
-              <div class="flex items-center gap-2 text-sm text-gray-400">
-                <i data-lucide="check" class="h-4 w-4 text-cyber-green"></i>
-                Auditorías de infraestructura
-              </div>
-            </div>
-          </article>
-
-          <!-- Servicio 2 -->
-          <article
-            class="interactive-card reveal group rounded-2xl border border-white/10 bg-cyber-panel p-7"
-          >
-            <div
-              class="flex h-12 w-12 items-center justify-center rounded-xl border border-cyber-cyan/20 bg-cyber-cyan/5 transition group-hover:bg-cyber-cyan/10"
-            >
-              <i
-                data-lucide="search-check"
-                class="h-6 w-6 text-cyber-cyan"
-              ></i>
-            </div>
-
-            <p class="mt-7 terminal-text text-xs text-gray-600">
-              SERVICE_02
-            </p>
-
-            <h3 class="mt-2 text-xl font-bold text-white">
-              Seguridad Ofensiva / Pentesting
-            </h3>
-
-            <p class="mt-4 text-sm leading-7 text-cyber-muted">
-              Evaluación de seguridad mediante técnicas de reconocimiento, 
-              enumeración y explotación controlada para identificar vulnerabilidades
-              reales y medir la superficie de ataque de una Organización
-            </p>
-
-            <div class="mt-7 space-y-3">
-              <div class="flex items-center gap-2 text-sm text-gray-400">
-                <i data-lucide="check" class="h-4 w-4 text-cyber-cyan"></i>
-                Seguridad web y de la aplicación
-              </div>
-
-              <div class="flex items-center gap-2 text-sm text-gray-400">
-                <i data-lucide="check" class="h-4 w-4 text-cyber-cyan"></i>
-                Detección y Gestión de vulnerabilidades
-              </div>
-
-              <div class="flex items-center gap-2 text-sm text-gray-400">
-                <i data-lucide="check" class="h-4 w-4 text-cyber-cyan"></i>
-                Pentesting de infraestructura y servicios
-              </div>
-            </div>
-          </article>
-
-          <!-- Servicio 3 -->
-          <article
-            class="interactive-card reveal group rounded-2xl border border-white/10 bg-cyber-panel p-7"
-          >
-            <div
-              class="flex h-12 w-12 items-center justify-center rounded-xl border border-purple-400/20 bg-purple-400/5 transition group-hover:bg-purple-400/10"
-            >
-              <i
-                data-lucide="server-cog"
-                class="h-6 w-6 text-purple-300"
-              ></i>
-            </div>
-
-            <p class="mt-7 terminal-text text-xs text-gray-600">
-              SERVICE_03
-            </p>
-
-            <h3 class="mt-2 text-xl font-bold text-white">
-              Implementación Tecnológica
-            </h3>
-
-            <p class="mt-4 text-sm leading-7 text-cyber-muted">
-              Implementación y configuración de herramientas destinadas
-              a mejorar las capacidades de prevención, detección,
-              monitoreo y respuesta.
-            </p>
-
-            <div class="mt-7 space-y-3">
-              <div class="flex items-center gap-2 text-sm text-gray-400">
-                <i data-lucide="check" class="h-4 w-4 text-purple-300"></i>
-                SIEM
-              </div>
-
-              <div class="flex items-center gap-2 text-sm text-gray-400">
-                <i data-lucide="check" class="h-4 w-4 text-purple-300"></i>
-                EDR
-              </div>
-
-              <div class="flex items-center gap-2 text-sm text-gray-400">
-                <i data-lucide="check" class="h-4 w-4 text-purple-300"></i>
-                VPN y controles de acceso
-              </div>
-            </div>
-          </article>
-
-        </div>
+  <!-- HABILIDADES -->
+  <section class="section dark" id="habilidades">
+    <div class="wrap">
+      <h2 class="reveal">Habilidades</h2>
+      <div class="skills">
+        <article class="skill-group reveal">
+          <h3>Ofensiva</h3>
+          <ul>
+            <li style="--lvl:85%"><span>Pentesting web</span></li>
+            <li style="--lvl:80%"><span>Active Directory</span></li>
+            <li style="--lvl:70%"><span>Escalada de privilegios</span></li>
+            <li style="--lvl:65%"><span>Ingeniería social</span></li>
+          </ul>
+        </article>
+        <article class="skill-group reveal">
+          <h3>Defensiva</h3>
+          <ul>
+            <li style="--lvl:75%"><span>Análisis de logs / SIEM</span></li>
+            <li style="--lvl:70%"><span>Respuesta a incidentes</span></li>
+            <li style="--lvl:60%"><span>Hardening de sistemas</span></li>
+            <li style="--lvl:55%"><span>Análisis de malware</span></li>
+          </ul>
+        </article>
+        <article class="skill-group reveal">
+          <h3>Herramientas</h3>
+          <div class="chips">
+            <span>Nmap</span><span>Burp Suite</span><span>Metasploit</span><span>Wireshark</span>
+            <span>BloodHound</span><span>Nessus</span><span>Splunk</span><span>Python</span>
+            <span>Bash</span><span>Linux</span><span>Docker</span><span>Git</span>
+          </div>
+        </article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- ==========================================
-         SOBRE MÍ XD
-    =========================================== -->
-    <section id="sobre-mi">
-      <div class="mx-auto max-w-7xl px-5 py-24 sm:px-8">
+  <!-- CERTIFICACIONES -->
+  <section class="section" id="certificaciones">
+    <div class="wrap">
+      <h2 class="reveal">Certificaciones</h2>
+      <p class="lead reveal">Toca una certificación para verla en grande.</p>
+      <div class="cert-grid" id="certGrid"></div>
+    </div>
+  </section>
 
-        <div class="grid items-center gap-14 lg:grid-cols-[0.8fr_1.2fr]">
+  <!-- TRAYECTORIA -->
+  <section class="section alt" id="trayectoria">
+    <div class="wrap narrow">
+      <h2 class="reveal">Trayectoria</h2>
+      <ol class="timeline">
+        <li class="reveal"><time>2025 – Actualidad</time><h3>Analista de seguridad · Empresa</h3><p>Describe en una línea tus responsabilidades y logros principales.</p></li>
+        <li class="reveal"><time>2023 – 2025</time><h3>Pentester junior · Empresa</h3><p>Evaluaciones de seguridad en aplicaciones web e infraestructura interna.</p></li>
+        <li class="reveal"><time>2021 – 2023</time><h3>Formación autodidacta · HTB, TryHackMe</h3><p>Laboratorios, CTFs y preparación de certificaciones.</p></li>
+      </ol>
+    </div>
+  </section>
 
-          <!-- Perfil visual -->
-          <div class="reveal">
-            <div
-              class="relative mx-auto max-w-md overflow-hidden rounded-3xl border border-white/10 bg-cyber-panel p-7"
-            >
-              <div
-                class="absolute right-[-50px] top-[-50px] h-48 w-48 rounded-full bg-cyber-green/5 blur-3xl"
-              ></div>
-
-              <div
-                class="flex aspect-square items-center justify-center rounded-2xl border border-white/5 bg-black/30"
-              >
-                <div class="text-center">
-                  <div
-                    class="mx-auto flex h-24 w-24 items-center justify-center rounded-3xl border border-cyber-green/20 bg-cyber-green/5"
-                  >
-                    <i
-                      data-lucide="shield"
-                      class="h-11 w-11 text-cyber-green"
-                    ></i>
-                  </div>
-
-                  <p class="mt-6 terminal-text text-xs text-gray-600">
-                    Jean Piere Guzmán
-                  </p>
-
-                  <p class="mt-1 text-lg font-bold text-white">
-                    CYBERSECURITY
-                  </p>
-
-                  <p class="mt-1 terminal-text text-xs text-cyber-green">
-                    SECURITY_ENGINEER
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Texto -->
-          <div class="reveal">
-            <p class="terminal-text text-xs uppercase tracking-[0.25em] text-cyber-green">
-              03 / Sobre mí
-            </p>
-
-            <h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-              Tecnología, análisis y seguridad.
-            </h2>
-
-            <div class="mt-7 space-y-5 text-sm leading-8 text-cyber-muted sm:text-base">
-              <p>
-                Soy un Candidato a Ingeniería de Ciberseguridad enfocado en comprender
-                cómo funcionan las infraestructuras tecnológicas y cómo
-                pueden fortalecerse frente a amenazas digitales.
-              </p>
-
-              <p>
-                Mi enfoque combina conocimientos de redes, sistemas,
-                seguridad ofensiva y defensiva para analizar problemas
-                desde diferentes perspectivas y desarrollar soluciones
-                prácticas.
-              </p>
-
-              <p>
-                La seguridad ofensiva, el pentesting, la investigación
-                de vulnerabilidades y la implementación de controles
-                defensivos forman parte central de mi formación técnica.
-              </p>
-            </div>
-
-            <!-- Mini características -->
-            <div class="mt-9 grid gap-4 sm:grid-cols-2">
-              <div class="rounded-xl border border-white/5 bg-white/[0.02] p-4">
-                <div class="flex items-center gap-3">
-                  <i data-lucide="crosshair" class="h-5 w-5 text-cyber-green"></i>
-                  <span class="text-sm font-semibold text-white">
-                    Pensamiento ofensivo
-                  </span>
-                </div>
-              </div>
-
-              <div class="rounded-xl border border-white/5 bg-white/[0.02] p-4">
-                <div class="flex items-center gap-3">
-                  <i data-lucide="lock-keyhole" class="h-5 w-5 text-cyber-cyan"></i>
-                  <span class="text-sm font-semibold text-white">
-                    Defensa estratégica
-                  </span>
-                </div>
-              </div>
-
-              <div class="rounded-xl border border-white/5 bg-white/[0.02] p-4">
-                <div class="flex items-center gap-3">
-                  <i data-lucide="network" class="h-5 w-5 text-cyber-green"></i>
-                  <span class="text-sm font-semibold text-white">
-                    Networking
-                  </span>
-                </div>
-              </div>
-
-              <div class="rounded-xl border border-white/5 bg-white/[0.02] p-4">
-                <div class="flex items-center gap-3">
-                  <i data-lucide="microscope" class="h-5 w-5 text-cyber-cyan"></i>
-                  <span class="text-sm font-semibold text-white">
-                    Análisis técnico
-                  </span>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
+  <!-- CONTACTO -->
+  <footer class="section dark contact" id="contacto">
+    <div class="wrap">
+      <h2 class="reveal">Hablemos</h2>
+      <p class="lead reveal">Disponible para oportunidades, colaboraciones y proyectos de seguridad.</p>
+      <div class="links reveal">
+        <a class="btn btn-light" href="mailto:tucorreo@ejemplo.com">tucorreo@ejemplo.com</a>
+        <a class="btn btn-ghost" href="https://linkedin.com/in/tu-usuario" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/tu-usuario" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="https://app.hackthebox.com/profile/tu-id" target="_blank" rel="noopener">Hack The Box</a>
       </div>
-    </section>
-
-    <!-- ==========================================
-         CONTACTO
-    =========================================== -->
-    <section id="contacto" class="border-t border-white/5 bg-[#090D16]">
-      <div class="mx-auto max-w-7xl px-5 py-24 sm:px-8">
-
-        <div class="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
-
-          <!-- Información -->
-          <div class="reveal">
-            <p class="terminal-text text-xs uppercase tracking-[0.25em] text-cyber-green">
-              04 / Contacto
-            </p>
-
-            <h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-              Hablemos de seguridad.
-            </h2>
-
-            <p class="mt-5 max-w-lg leading-7 text-cyber-muted">
-              ¿Tienes una infraestructura que evaluar, un proyecto
-              tecnológico o necesitas fortalecer tu postura de seguridad?
-              Puedes escribirme directamente.
-            </p>
-
-            <!-- Redes -->
-            <div class="mt-8 space-y-3">
-
-              <!-- LinkedIn -->
-              <a
-                href="https://www.linkedin.com/in/jean-piere-g-6a7903389?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="group flex items-center gap-4 rounded-xl border border-white/5 bg-white/[0.02] p-4 transition hover:border-cyber-cyan/20 hover:bg-cyber-cyan/[0.03]"
-              >
-                <div
-                  class="flex h-11 w-11 items-center justify-center rounded-lg border border-white/10 bg-white/[0.03]"
-                >
-                  <i data-lucide="linkedin" class="h-5 w-5 text-gray-400 group-hover:text-cyber-cyan"></i>
-                </div>
-
-                <div>
-                  <p class="text-sm font-semibold text-white">
-                    LinkedIn
-                  </p>
-                  <p class="text-xs text-gray-500">
-                    Perfil profesional
-                  </p>
-                </div>
-
-                <i
-                  data-lucide="arrow-up-right"
-                  class="ml-auto h-4 w-4 text-gray-700 transition group-hover:text-cyber-cyan"
-                ></i>
-              </a>
-
-              <!-- GitHub -->
-              <a
-                href="https://github.com/termblack"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="group flex items-center gap-4 rounded-xl border border-white/5 bg-white/[0.02] p-4 transition hover:border-cyber-green/20 hover:bg-cyber-green/[0.03]"
-              >
-                <div
-                  class="flex h-11 w-11 items-center justify-center rounded-lg border border-white/10 bg-white/[0.03]"
-                >
-                  <i data-lucide="github" class="h-5 w-5 text-gray-400 group-hover:text-cyber-green"></i>
-                </div>
-
-                <div>
-                  <p class="text-sm font-semibold text-white">
-                    GitHub
-                  </p>
-                  <p class="text-xs text-gray-500">
-                    Proyectos y código
-                  </p>
-                </div>
-
-                <i
-                  data-lucide="arrow-up-right"
-                  class="ml-auto h-4 w-4 text-gray-700 transition group-hover:text-cyber-green"
-                ></i>
-              </a>
-
-              <!-- HTB -->
-              <a
-                href="https://app.hackthebox.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="group flex items-center gap-4 rounded-xl border border-white/5 bg-white/[0.02] p-4 transition hover:border-purple-400/20 hover:bg-purple-400/[0.03]"
-              >
-                <div
-                  class="flex h-11 w-11 items-center justify-center rounded-lg border border-white/10 bg-white/[0.03]"
-                >
-                  <i data-lucide="terminal-square" class="h-5 w-5 text-gray-400 group-hover:text-purple-300"></i>
-                </div>
-
-                <div>
-                  <p class="text-sm font-semibold text-white">
-                    Hack The Box
-                  </p>
-                  <p class="text-xs text-gray-500">
-                    Laboratorios y práctica
-                  </p>
-                </div>
-
-                <i
-                  data-lucide="arrow-up-right"
-                  class="ml-auto h-4 w-4 text-gray-700 transition group-hover:text-purple-300"
-                ></i>
-              </a>
-
-            </div>
-          </div>
-
-          <!-- Formulario -->
-          <div class="reveal">
-            <div class="glass rounded-2xl border border-white/10 p-6 sm:p-8">
-
-              <form
-                action="https://formspree.io/f/mbglokzz"
-                method="POST"
-                class="space-y-6"
-              >
-
-                <!-- Nombre -->
-                <div>
-                  <label
-                    for="name"
-                    class="mb-2 block text-sm font-medium text-gray-300"
-                  >
-                    Nombre
-                  </label>
-
-                  <input
-                    id="name"
-                    name="name"
-                    type="text"
-                    placeholder="Tu nombre"
-                    required
-                    class="w-full rounded-xl border border-white/10 bg-black/20 px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-gray-600 focus:border-cyber-green/40 focus:ring-1 focus:ring-cyber-green/30"
-                  />
-                </div>
-
-                <!-- Correo -->
-                <div>
-                  <label
-                    for="email"
-                    class="mb-2 block text-sm font-medium text-gray-300"
-                  >
-                    Correo
-                  </label>
-
-                  <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    placeholder="tu@email.com"
-                    required
-                    class="w-full rounded-xl border border-white/10 bg-black/20 px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-gray-600 focus:border-cyber-green/40 focus:ring-1 focus:ring-cyber-green/30"
-                  />
-                </div>
-
-                <!-- Mensaje -->
-                <div>
-                  <label
-                    for="message"
-                    class="mb-2 block text-sm font-medium text-gray-300"
-                  >
-                    Mensaje
-                  </label>
-
-                  <textarea
-                    id="message"
-                    name="message"
-                    rows="6"
-                    placeholder="Cuéntame brevemente sobre tu proyecto o necesidad..."
-                    required
-                    class="w-full resize-none rounded-xl border border-white/10 bg-black/20 px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-gray-600 focus:border-cyber-green/40 focus:ring-1 focus:ring-cyber-green/30"
-                  ></textarea>
-                </div>
-
-                <!-- Submit -->
-                <button
-                  type="submit"
-                  class="btn-primary flex w-full items-center justify-center gap-2 rounded-xl bg-cyber-green px-5 py-3.5 text-sm font-bold text-black"
-                >
-                  Enviar mensaje
-                  <i data-lucide="send" class="h-4 w-4"></i>
-                </button>
-
-                <p class="text-center text-xs text-gray-600">
-                  Este formulario es compatible Formspree.
-                </p>
-
-              </form>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ==========================================
-       FOOTER
-  =========================================== -->
-  <footer class="border-t border-white/5 bg-[#07090E]">
-    <div class="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-8 sm:px-8 md:flex-row md:items-center md:justify-between">
-
-      <p class="terminal-text text-xs text-gray-600">
-        © <span id="year"></span> Jean Piere Guzmán. All systems secured.
-      </p>
-
-      <p class="terminal-text text-xs text-gray-700">
-        CYBERSECURITY / NETWORKS / SECURITY
-      </p>
-
+      <p class="copy">© 2026 Tu Nombre Apellido</p>
     </div>
   </footer>
 
-  <!-- ==========================================
-       JAVASCRIPT MÍNIMO
-  =========================================== -->
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
+  <!-- VISOR DE CERTIFICADOS -->
+  <dialog class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose" aria-label="Cerrar">&times;</button>
+    <img id="lbImg" alt="">
+    <p id="lbCap"></p>
+  </dialog>
 
-      /* Inicializar iconos Lucide */
-      lucide.createIcons();
-
-      /* Año automático del footer */
-      document.getElementById("year").textContent = new Date().getFullYear();
-
-      /* ========================================
-         MENÚ MÓVIL
-      ======================================== */
-      const menuButton = document.getElementById("menu-button");
-      const mobileMenu = document.getElementById("mobile-menu");
-      const mobileLinks = document.querySelectorAll(".mobile-link");
-
-      menuButton.addEventListener("click", () => {
-        const isOpen = !mobileMenu.classList.contains("hidden");
-
-        mobileMenu.classList.toggle("hidden");
-
-        menuButton.setAttribute(
-          "aria-expanded",
-          String(!isOpen)
-        );
-
-        menuButton.innerHTML = isOpen
-          ? '<i data-lucide="menu" class="h-5 w-5"></i>'
-          : '<i data-lucide="x" class="h-5 w-5"></i>';
-
-        lucide.createIcons();
-      });
-
-      /* Cerrar menú al hacer click en un enlace */
-      mobileLinks.forEach((link) => {
-        link.addEventListener("click", () => {
-          mobileMenu.classList.add("hidden");
-
-          menuButton.setAttribute("aria-expanded", "false");
-
-          menuButton.innerHTML =
-            '<i data-lucide="menu" class="h-5 w-5"></i>';
-
-          lucide.createIcons();
-        });
-      });
-
-      /* ========================================
-         REVEAL ON SCROLL
-      ======================================== */
-      const revealElements = document.querySelectorAll(".reveal");
-
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("active");
-              observer.unobserve(entry.target);
-            }
-          });
-        },
-        {
-          threshold: 0.12
-        }
-      );
-
-      revealElements.forEach((element) => {
-        observer.observe(element);
-      });
-
-    });
-  </script>
-
+  <script src="main.js"></script>
 </body>
 </html>
